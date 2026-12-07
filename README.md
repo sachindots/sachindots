@@ -1,82 +1,59 @@
-<a href="https://sachinselvaraju.tech"><img src="assets/header.svg" alt="Sachin Selvaraju. Building ArimaOps, sharing it as DotKIOS." width="100%"></a>
+<a href="https://sachinselvaraju.tech"><img src="assets/ops-panel.svg" alt="Operator console for Sachin Selvaraju: active projects, an entity graph of projects and skills, verified telemetry, a 2024-to-now timeline and a log of recent releases." width="100%"></a>
 
 <p align="center">
-  <a href="https://sachinselvaraju.tech"><img src="https://img.shields.io/badge/sachinselvaraju.tech-0d0c0a?style=for-the-badge&logo=googlechrome&logoColor=f2a93b" alt="Website"></a>
-  <a href="https://www.instagram.com/sachin.dots/"><img src="https://img.shields.io/badge/@sachin.dots-0d0c0a?style=for-the-badge&logo=instagram&logoColor=4fc3ff" alt="Instagram"></a>
-  <a href="https://www.linkedin.com/in/sachinselvaraju/"><img src="https://img.shields.io/badge/LinkedIn-0d0c0a?style=for-the-badge&logo=linkedin&logoColor=f3eee5" alt="LinkedIn"></a>
-  <a href="mailto:sachinselvarajuofficial@gmail.com"><img src="https://img.shields.io/badge/Email_me-f2a93b?style=for-the-badge&logo=gmail&logoColor=1a1206" alt="Email"></a>
+  <a href="https://sachinselvaraju.tech"><img src="https://img.shields.io/badge/SITE-sachinselvaraju.tech-050506?style=for-the-badge&labelColor=0b0c0e&color=050506" alt="Website"></a>
+  <a href="https://www.instagram.com/sachin.dots/"><img src="https://img.shields.io/badge/DOTKIOS-@sachin.dots-050506?style=for-the-badge&logo=instagram&logoColor=4fc3ff&labelColor=0b0c0e&color=050506" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/sachinselvaraju/"><img src="https://img.shields.io/badge/LINKEDIN-sachinselvaraju-050506?style=for-the-badge&logo=linkedin&logoColor=f4f4f2&labelColor=0b0c0e&color=050506" alt="LinkedIn"></a>
+  <a href="mailto:sachinselvarajuofficial@gmail.com"><img src="https://img.shields.io/badge/CONTACT-email-4fc3ff?style=for-the-badge&logo=gmail&logoColor=050506&labelColor=f4f4f2" alt="Email"></a>
 </p>
 
-I work across Python and Rust backends, AI systems and security. I like the parts where they meet: agents that write code but can't merge it, models that catch attacks, and pipelines that don't break at 2 a.m. Before this I evaluated Alexa's LLM answers at Amazon and moved 10+ production Java services to FastAPI.
+```text
+> whoami
+  sachin.dots · builds AI agent teams, malware detectors and the backends under them
+> status
+  open to work and collaborations · shipping weekly on DotKIOS
+```
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### `01` &nbsp;OPERATIONS
 
-<img src="assets/lion.svg" width="44" alt="">
+| ID | OPERATION | WHAT IT DOES | SIGNAL | LINKS |
+|:--|:--|:--|:--|:--|
+| `OP-01` | **ArimaOps** · அரிமா | A self-hosted team of AI agents. A lead plans, workers build in sandboxes, a second model from another maker reviews, and only you merge. | `3 MiB` idle · `37.8k` req/s | [site](https://arimaops.tech) · [build log](https://sachinselvaraju.tech/blog/building-arimaops-ai-agent-team/) · [code](https://github.com/sachindots/arimaops) |
+| `OP-02` | **DotKIOS** | My channel: Dot, a 3D AI co-host, explains practical AI with free tools and real repos. Every reel gets a written version. | weekly | [instagram](https://www.instagram.com/sachin.dots/) · [blog](https://sachinselvaraju.tech/blog/) |
+| `OP-03` | **MalBro** | Hybrid malware detector: a static model plus a behaviour model from sandboxed emulation, fused without leakage. | `98.0%` @ 1% FPR | [build log](https://sachinselvaraju.tech/blog/malbro-hybrid-malware-detector/) · [code](https://github.com/sachindots/MalwareDetectorAI) |
+| `OP-04` | **RoleFit** | Private resume builder that scores a resume against a job description, in the browser. Built by a 6-agent ArimaOps team. | `202` tests | [app](https://sachinselvaraju.tech/rolefit/) · [code](https://github.com/sachindots/rolefit) |
+| `OP-05` | **ID Linux** | Download manager for Linux that splits one file across Wi-Fi and USB tethering. | `.deb` v0.2.5 | [code](https://github.com/sachindots/IDLinux) |
+| `OP-06` | **Neural WAF** | Character-level TextCNN that blocks SQLi, XSS, traversal and command injection without signatures. | CSIC 2010 | [code](https://github.com/sachindots/DeepLearningFirewall) |
+| `OP-07` | **HuntAI** | LLM-guided recon for authorised red-team work, where a human approves every active step. | MITRE ATT&CK | [code](https://github.com/sachindots/HuntAI) |
 
-### [ArimaOps](https://arimaops.tech) · அரிமா
+### `02` &nbsp;TRANSMISSIONS
 
-**A team of AI agents on your own machine, with you as the approver.**
-A lead plans and hands out tasks. Workers build in their own containers and open pull requests. A reviewer and a second model check each other, and gates decide when work is done. HQ never merges or sends anything for you.
+Latest from the blog, refreshed daily from the RSS feed.
 
-`3 MiB` idle · `37.8k` req/s · `6` agent CLIs · Rust HQ
+<!-- BLOG:START -->
+| DATE | POST |
+|:--|:--|
+| `2026-12-11` | [Molmo 3: a free AI that guesses distance from one photo](https://sachinselvaraju.tech/blog/molmo-3-distance-from-one-photo/) |
+| `2026-12-10` | [3 AI and research internships closing soon (December 2026)](https://sachinselvaraju.tech/blog/ai-research-internships-december-2026/) |
+| `2026-12-09` | [I tested Amazon’s Chronos-3 forecasting AI on real electricity data](https://sachinselvaraju.tech/blog/amazon-chronos-3-forecast-test/) |
+| `2026-11-10` | [Building ArimaOps: a team of AI agents I can actually trust](https://sachinselvaraju.tech/blog/building-arimaops-ai-agent-team/) |
+| `2026-07-22` | [MalBro: from a malware-image CNN to a detector that catches 98%](https://sachinselvaraju.tech/blog/malbro-hybrid-malware-detector/) |
+<!-- BLOG:END -->
 
-[Site](https://arimaops.tech) · [90 s tour](https://arimaops.tech/assets/video/tour.mp4) · [Code](https://github.com/sachindots/arimaops)
+<details>
+<summary><code>03</code> &nbsp;<b>SERVICE RECORD</b></summary>
 
-</td>
-<td width="50%" valign="top">
+| WHEN | ROLE | NOTES |
+|:--|:--|:--|
+| Oct 2025 – Sep 2026 | ML Data Associate II · **Amazon** | Evaluated 200+ Alexa LLM responses a day; structured failure patterns for model improvement. |
+| May – Sep 2025 | Python Developer · **Utsaha Technologies** | Moved 10+ Spring Boot microservices to FastAPI; REST APIs and ETL for AI models. |
+| Aug 2024 – Apr 2025 | Freelance Developer · **Atmega Software** | 8+ client and startup projects: automation, web apps, integrations. |
+| Community | **OWASP Erode** · founder · **GDSC PSGCAS** · co-founder | Cloud workshops, a hackathon, and a live CTF for 300+ teams. |
 
-<img src="assets/dot-badge.png" width="44" alt="">
-
-### [DotKIOS](https://sachinselvaraju.tech/#dotkios)
-
-**Knowledge is OpenSource.**
-My content channel. Every week Dot, my 3D AI co-host, explains practical AI and tech using free tools and real GitHub repos. It's for students, career switchers and anyone starting from zero. Each video gets a written version on my blog.
-
-`1` long video + `3–4` Shorts a week
-
-[Instagram](https://www.instagram.com/sachin.dots/) · [Blog](https://sachinselvaraju.tech/blog/)
-
-</td>
-</tr>
-</table>
-
-### Things I've built
-
-| | What it does | Proof |
-|---|---|---|
-| **[MalBro](https://github.com/sachindots/MalwareDetectorAI)** | Hybrid malware detector for Windows PE and Linux ELF. A static LightGBM model plus a behaviour model from sandboxed emulation, fused by stacking. Fully offline. | **0.997** ROC-AUC · **98%** caught at 1% false positives |
-| **[RoleFit](https://github.com/sachindots/rolefit)** | Private resume builder that scores a resume against a job description, in the browser. Built by a 6-agent ArimaOps team. | [Live app](https://sachinselvaraju.tech/rolefit/) · 202 tests |
-| **[ID Linux](https://github.com/sachindots/IDLinux)** | Download manager for Linux that splits one file across Wi-Fi and USB tethering, with browser capture. | `.deb` package |
-| **[Neural WAF](https://github.com/sachindots/DeepLearningFirewall)** | A character-level TextCNN that reads raw HTTP and blocks SQLi, XSS, traversal and command injection without signatures. | Trained on CSIC 2010 (~61k requests) |
-| **[HuntAI](https://github.com/sachindots/HuntAI)** | LLM-guided recon for authorised red-team work. The model proposes, a human approves every active step. | Scope guard · MITRE ATT&CK mapping |
-
-### Toolbox
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0d0c0a?style=flat-square&logo=python&logoColor=f2a93b" alt="Python">
-  <img src="https://img.shields.io/badge/Rust-0d0c0a?style=flat-square&logo=rust&logoColor=f2a93b" alt="Rust">
-  <img src="https://img.shields.io/badge/TypeScript-0d0c0a?style=flat-square&logo=typescript&logoColor=f2a93b" alt="TypeScript">
-  <img src="https://img.shields.io/badge/SQL-0d0c0a?style=flat-square&logo=postgresql&logoColor=f2a93b" alt="SQL">
-  <img src="https://img.shields.io/badge/FastAPI-0d0c0a?style=flat-square&logo=fastapi&logoColor=f2a93b" alt="FastAPI">
-  <img src="https://img.shields.io/badge/React-0d0c0a?style=flat-square&logo=react&logoColor=f2a93b" alt="React">
-  <img src="https://img.shields.io/badge/TensorFlow-0d0c0a?style=flat-square&logo=tensorflow&logoColor=f2a93b" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/scikit--learn-0d0c0a?style=flat-square&logo=scikitlearn&logoColor=f2a93b" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/LangGraph-0d0c0a?style=flat-square&logo=langchain&logoColor=f2a93b" alt="LangGraph">
-  <img src="https://img.shields.io/badge/Docker-0d0c0a?style=flat-square&logo=docker&logoColor=f2a93b" alt="Docker">
-  <img src="https://img.shields.io/badge/GCP-0d0c0a?style=flat-square&logo=googlecloud&logoColor=f2a93b" alt="Google Cloud">
-  <img src="https://img.shields.io/badge/AWS-0d0c0a?style=flat-square&logo=amazonwebservices&logoColor=f2a93b" alt="AWS">
-</p>
-
-### Off the keyboard
-
-Founder of the OWASP Erode chapter. President of the Datatrons Club and co-founder of the Google Developer Student Club at PSGCAS, where we ran Google Cloud workshops, a hackathon and a live CTF for 300+ teams. M.Sc. Data Analytics, Christ University.
-
-<br>
+</details>
 
 <p align="center">
-  <img src="assets/dot-badge.png" width="56" alt="Dot, the DotKIOS mascot"><br>
-  <sub><i>Knowledge is OpenSource. So is your next step.</i></sub><br>
-  <sub><a href="https://sachinselvaraju.tech/resume.pdf">Resume</a> · open to work and collaborations</sub>
+  <img src="assets/dot-badge.png" width="48" alt="Dot, the DotKIOS mascot"><br>
+  <sub><code>KNOWLEDGE IS OPENSOURCE. SO IS YOUR NEXT STEP.</code></sub><br>
+  <sub><a href="https://sachinselvaraju.tech/resume.pdf">resume.pdf</a> · <a href="https://sachinselvaraju.tech">sachinselvaraju.tech</a></sub>
 </p>

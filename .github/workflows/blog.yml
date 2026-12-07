@@ -1,0 +1,33 @@
+name: Refresh console
+
+on:
+  schedule:
+    - cron: "30 1 * * *" # 07:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Redraw the ops panel from live GitHub data
+        # If either fetch fails, keep yesterday's panel rather than drawing an empty one.
+        run: |
+          if gh api graphql -f query='{ user(login:"sachindots") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { contributionCount } } } } } }' \
+               --jq '.data.user.contributionsCollection.contributionCalendar | {total: .totalContributions, weeks: [.weeks[-26:][] | [.contributionDays[].contributionCount]]}' > /tmp/contrib.json \
+             && gh api "repos/sachindots/arimaops/commits?per_page=3" --jq '.[] | .sha[0:7] + " " + (.commit.message | split("\n")[0])' > /tmp/commits.txt; then
+            python3 scripts/make_panel.py /tmp/contrib.json /tmp/commits.txt
+          fi
+      - run: python3 scripts/update_blog.py
+      - name: Commit if anything changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Refresh console"
+          git push
