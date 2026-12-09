@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://sachinselvaraju.tech">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-      <img alt="Sachin Selvaraju — Animated systems topology linking ArimaOps, FinDot, MalBro, and RoleFit." src="assets/hero-dark.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/topology-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/topology-light.svg">
+      <img alt="Sachin Selvaraju — Animated systems topology linking ArimaOps, FinDot, MalBro, and RoleFit." src="assets/topology-dark.svg" width="100%">
     </picture>
   </a>
 </p>
