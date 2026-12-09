@@ -26,8 +26,8 @@ def entries(xml_text):
 
 def block(items):
     if not items:
-        return "_No transmissions yet._"
-    rows = ["| DATE | POST |", "|:--|:--|"]
+        return "_No posts yet._"
+    rows = ["| Date | Article |", "|:--|:--|"]
     rows += [f"| `{d}` | [{t.replace('|', '/')}]({u}) |" for d, t, u in items]
     return "\n".join(rows)
 
