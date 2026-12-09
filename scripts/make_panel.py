@@ -2,8 +2,8 @@
 """Generate animated, dual-theme (dark & light) SVGs for Sachin's GitHub profile.
 
 Outputs:
-  assets/hero-dark.svg
-  assets/hero-light.svg
+  assets/topology-dark.svg
+  assets/topology-light.svg
   assets/projects-dark.svg
   assets/projects-light.svg
 
@@ -498,9 +498,9 @@ def build_projects(theme: str, p: dict) -> str:
 def main():
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     for theme, palette in THEMES.items():
-        (ASSETS_DIR / f"hero-{theme}.svg").write_text(build_hero(theme, palette), encoding="utf-8")
+        (ASSETS_DIR / f"topology-{theme}.svg").write_text(build_hero(theme, palette), encoding="utf-8")
         (ASSETS_DIR / f"projects-{theme}.svg").write_text(build_projects(theme, palette), encoding="utf-8")
-    print("generated 4 animated SVGs (hero + sliding project cards in dark and light)")
+    print("generated 4 animated SVGs (topology hero + sliding project cards in dark and light)")
 
 
 if __name__ == "__main__":
