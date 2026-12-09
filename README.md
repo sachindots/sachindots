@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-      <img alt="Sachin Selvaraju — Building AI agent systems, quantitative finance analytics, and ML security tools." src="assets/hero-dark.svg" width="100%">
+      <img alt="Sachin Selvaraju — Animated systems topology linking ArimaOps, FinDot, MalBro, and RoleFit." src="assets/hero-dark.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -19,72 +19,38 @@
 
 ---
 
-### Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>ArimaOps · அரிமா</h4>
-      <sub><code>Rust</code> · <code>AI Agent Teams</code> · <code>3 MiB idle</code> · <code>37.8k req/s</code></sub>
-      <p>Self-hosted AI agent teams directed from your phone. A lead plans, workers execute in isolated sandboxes, a second model reviews, and only you merge.</p>
-      <a href="https://arimaops.tech">Site</a> ·
-      <a href="https://sachinselvaraju.tech/blog/building-arimaops-ai-agent-team/">Build Log</a> ·
-      <a href="https://github.com/sachindots/arimaops">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>FinDot</h4>
-      <sub><code>FastAPI</code> · <code>React</code> · <code>NSE Quant</code> · <code>18 chapters</code></sub>
-      <p>Privacy-first Indian equity portfolio engine with live NSE tracking, VaR &amp; Sharpe risk lab, behavioral trade forensics, AI graph coach, and a self-study Finance Academy.</p>
-      <a href="https://sachinselvaraju.tech/FinDot/">Live Demo</a> ·
-      <a href="https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/">Build Log</a> ·
-      <a href="https://github.com/sachindots/FinDot">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>MalBro</h4>
-      <sub><code>Python</code> · <code>LightGBM</code> · <code>98.0% TPR @ 1% FPR</code></sub>
-      <p>Hybrid PE malware detector fusing static binary features with sandboxed dynamic emulation behavior, evaluated strictly out-of-fold without train/test leakage.</p>
-      <a href="https://sachinselvaraju.tech/blog/malbro-hybrid-malware-detector/">Build Log</a> ·
-      <a href="https://github.com/sachindots/MalwareDetectorAI">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>RoleFit</h4>
-      <sub><code>TypeScript</code> · <code>Local-First</code> · <code>202 tests</code></sub>
-      <p>Private, browser-local ATS resume builder and job-description match studio with zero server storage — built end-to-end by a 6-agent ArimaOps team.</p>
-      <a href="https://sachinselvaraju.tech/rolefit/">Live App</a> ·
-      <a href="https://github.com/sachindots/rolefit">Code</a>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>More Open Source &amp; Community Projects</b></summary>
-
-<br>
-
-| Project | Focus | Signal | Links |
-|:--|:--|:--|:--|
-| **DotKIOS** | Weekly AI explainers with runnable laptop-friendly repos | `@sachin.dots` | [Instagram](https://www.instagram.com/sachin.dots/) · [Code](https://github.com/sachindots/build-with-dot) |
-| **ID Linux** | Multi-network Linux download manager splitting files across Wi-Fi &amp; USB tethering | `.deb v0.2.5` | [Code](https://github.com/sachindots/IDLinux) |
-| **Boundary** | Local prompt-injection classifier and pre-inference gateway with reproducible benchmarks | Python | [Code](https://github.com/sachindots/prompt-injection-classifier) |
-| **exposecheck** | Audits what a Linux machine exposes: listening ports, firewall gaps &amp; Docker ports | Go | [Code](https://github.com/sachindots/exposecheck) |
-| **Neural WAF** | Character-level TextCNN firewall blocking SQLi, XSS &amp; traversal without signatures | CSIC 2010 | [Code](https://github.com/sachindots/DeepLearningFirewall) |
-| **HuntAI** | Human-in-the-loop LLM red-team reconnaissance mapped to MITRE ATT&amp;CK | Authorized labs | [Code](https://github.com/sachindots/HuntAI) |
-
-</details>
-
----
-
-### Activity & Shipped Benchmarks
+### Shipped Systems
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-    <img alt="26-week GitHub contribution calendar, recent commits, and verified project benchmarks." src="assets/activity-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+    <img alt="Auto-sliding project cards for ArimaOps, FinDot, MalBro, RoleFit, and DotKIOS Security Suite." src="assets/projects-dark.svg" width="100%">
   </picture>
 </p>
+
+| System | Domain | Links |
+|:--|:--|:--|
+| **ArimaOps · அரிமா** | Self-hosted AI agent teams (`Rust`) | [Site](https://arimaops.tech) · [Build Log](https://sachinselvaraju.tech/blog/building-arimaops-ai-agent-team/) · [Code](https://github.com/sachindots/arimaops) |
+| **FinDot** | Live NSE quant, trade forensics & 18-chapter academy (`FastAPI` · `React`) | [Live Demo](https://sachinselvaraju.tech/FinDot/) · [Build Log](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) · [Code](https://github.com/sachindots/FinDot) |
+| **MalBro** | Hybrid PE malware detector · `98.0%` TPR @ `1%` FPR (`LightGBM`) | [Build Log](https://sachinselvaraju.tech/blog/malbro-hybrid-malware-detector/) · [Code](https://github.com/sachindots/MalwareDetectorAI) |
+| **RoleFit** | Private browser-local ATS resume & JD match studio (`TypeScript`) | [Live App](https://sachinselvaraju.tech/rolefit/) · [Code](https://github.com/sachindots/rolefit) |
+| **DotKIOS** | Weekly practical AI explainers & runnable repos (`@sachin.dots`) | [Instagram](https://www.instagram.com/sachin.dots/) · [Code](https://github.com/sachindots/build-with-dot) |
+
+<details>
+<summary><b>More Open Source &amp; Security Tools</b></summary>
+
+<br>
+
+| Project | Focus | Signal | Code |
+|:--|:--|:--|:--|
+| **ID Linux** | Multi-network Linux download manager splitting files across Wi-Fi &amp; USB tethering | `.deb v0.2.5` | [IDLinux](https://github.com/sachindots/IDLinux) |
+| **Boundary** | Local prompt-injection classifier &amp; pre-inference gateway with benchmarks | `Python` | [prompt-injection-classifier](https://github.com/sachindots/prompt-injection-classifier) |
+| **exposecheck** | Audits exposed Linux listeners, firewall gaps &amp; published Docker ports | `Go` | [exposecheck](https://github.com/sachindots/exposecheck) |
+| **Neural WAF** | Signature-free character TextCNN blocking SQLi, XSS &amp; traversal | `CSIC 2010` | [DeepLearningFirewall](https://github.com/sachindots/DeepLearningFirewall) |
+| **HuntAI** | Human-in-the-loop LLM red-team recon mapped to MITRE ATT&amp;CK | `Authorized labs` | [HuntAI](https://github.com/sachindots/HuntAI) |
+
+</details>
 
 ---
 
@@ -95,11 +61,11 @@ Build logs and field notes from [sachinselvaraju.tech/blog](https://sachinselvar
 <!-- BLOG:START -->
 | Date | Article |
 |:--|:--|
-| `2026-12-12` | [Building FinDot: a privacy-first NSE portfolio tracker and finance course](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) |
-| `2026-12-11` | [Molmo 3: a free AI that guesses distance from one photo](https://sachinselvaraju.tech/blog/molmo-3-distance-from-one-photo/) |
-| `2026-12-10` | [3 AI and research internships closing soon (December 2026)](https://sachinselvaraju.tech/blog/ai-research-internships-december-2026/) |
-| `2026-12-09` | [Zero to FDE Ep 1 free notes: how software is really built](https://sachinselvaraju.tech/blog/zero-to-fde-ep01-free-notes/) |
-| `2026-12-09` | [I tested Amazon’s Chronos-3 forecasting AI on real electricity data](https://sachinselvaraju.tech/blog/amazon-chronos-3-forecast-test/) |
+| `2026‑12‑12` | [Building FinDot: a privacy-first NSE portfolio tracker and finance course](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) |
+| `2026‑12‑11` | [Molmo 3: a free AI that guesses distance from one photo](https://sachinselvaraju.tech/blog/molmo-3-distance-from-one-photo/) |
+| `2026‑12‑10` | [3 AI and research internships closing soon (December 2026)](https://sachinselvaraju.tech/blog/ai-research-internships-december-2026/) |
+| `2026‑12‑09` | [Zero to FDE Ep 1 free notes: how software is really built](https://sachinselvaraju.tech/blog/zero-to-fde-ep01-free-notes/) |
+| `2026‑12‑09` | [I tested Amazon’s Chronos-3 forecasting AI on real electricity data](https://sachinselvaraju.tech/blog/amazon-chronos-3-forecast-test/) |
 <!-- BLOG:END -->
 
 ---
