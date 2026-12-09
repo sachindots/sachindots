@@ -28,7 +28,7 @@ def block(items):
     if not items:
         return "_No posts yet._"
     rows = ["| Date | Article |", "|:--|:--|"]
-    rows += [f"| `{d}` | [{t.replace('|', '/')}]({u}) |" for d, t, u in items]
+    rows += [f"| `{d.replace('-', '\u2011')}` | [{t.replace('|', '/')}]({u}) |" for d, t, u in items]
     return "\n".join(rows)
 
 

@@ -1,4 +1,4 @@
-name: Refresh profile telemetry
+name: Refresh recent writing
 
 on:
   schedule:
@@ -11,24 +11,13 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - name: Redraw profile SVGs from live GitHub data
-        # Keep existing SVGs if GitHub API is transiently unavailable.
-        run: |
-          if gh api graphql -f query='{ user(login:"sachindots") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { contributionCount } } } } } }' \
-               --jq '.data.user.contributionsCollection.contributionCalendar | {total: .totalContributions, weeks: [.weeks[-26:][] | [.contributionDays[].contributionCount]]}' > /tmp/contrib.json \
-             && gh api graphql -f query='{ user(login:"sachindots") { repositories(first: 8, privacy: PUBLIC, isFork: false, orderBy: {field: PUSHED_AT, direction: DESC}) { nodes { name defaultBranchRef { target { ... on Commit { oid messageHeadline } } } } } } }' \
-               --jq '.data.user.repositories.nodes[] | select(.name != "sachindots" and .defaultBranchRef.target.oid != null) | "\(.name)|\(.defaultBranchRef.target.oid[0:7])|\(.defaultBranchRef.target.messageHeadline)"' | head -n 3 > /tmp/commits.txt; then
-            python3 scripts/make_panel.py /tmp/contrib.json /tmp/commits.txt
-          fi
       - run: python3 scripts/update_blog.py
       - name: Commit if anything changed
         run: |
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Refresh profile telemetry"
+          git commit -am "Refresh recent writing"
           git push
