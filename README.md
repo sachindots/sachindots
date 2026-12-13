@@ -32,7 +32,7 @@
 | System | Domain | Links |
 |:--|:--|:--|
 | **ArimaOps · அரிமா** | Self-hosted AI agent teams (`Rust`) | [Site](https://arimaops.tech) · [Build Log](https://sachinselvaraju.tech/blog/building-arimaops-ai-agent-team/) · [Code](https://github.com/sachindots/arimaops) |
-| **LearnD** | Free interview prep for 9 tech roles: 391-problem DSA path, 217 lessons & AI mocks (`Next.js` · `Supabase`) | [Live Site](https://dotlearnd.github.io) · [Code](https://github.com/DotLearnd/dotlearnd.github.io) |
+| **LearnD** | Free interview prep for 9 tech roles: 391-problem DSA path, 217 lessons & AI mocks (`Next.js` · `Supabase`) | [Live Site](https://dotlearnd.github.io) · [Build Log](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) · [Code](https://github.com/DotLearnd/dotlearnd.github.io) |
 | **FinDot** | Live NSE quant, trade forensics & 18-chapter academy (`FastAPI` · `React`) | [Live Demo](https://sachinselvaraju.tech/FinDot/) · [Build Log](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) · [Code](https://github.com/sachindots/FinDot) |
 | **MalBro** | Hybrid PE malware detector · `98.0%` TPR @ `1%` FPR (`LightGBM`) | [Build Log](https://sachinselvaraju.tech/blog/malbro-hybrid-malware-detector/) · [Code](https://github.com/sachindots/MalwareDetectorAI) |
 | **RoleFit** | Private browser-local ATS resume & JD match studio (`TypeScript`) | [Live App](https://sachinselvaraju.tech/rolefit/) · [Code](https://github.com/sachindots/rolefit) |
