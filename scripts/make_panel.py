@@ -262,6 +262,21 @@ def render_card_widget(theme: str, p: dict, card_key: str, uid: int, wx: float, 
         parts.append(txt(wx + ww - 14, wy + 25, "NSE", size=11, fill=p["emerald"], font=MONO, weight=700, anchor="end"))
         parts.append(txt(wx + ww - 14, wy + 43, "+95% VaR", size=10.5, fill=p["muted"], font=MONO, weight=500, anchor="end"))
 
+    elif card_key == "learnd":
+        # 19-step DSA path lighting up step by step
+        n_steps, tile, gap = 19, 11, 4
+        for i in range(n_steps):
+            tx = wx + 14 + i * (tile + gap)
+            lit = (i + 1) / (n_steps + 2) * 0.8
+            parts.append(
+                f'<rect x="{tx:.1f}" y="{wy + 17:.1f}" width="{tile}" height="28" rx="4" fill="{p["track"]}">'
+                f'<animate attributeName="fill" values="{p["track"]};{p["emerald"]};{p["emerald"]};{p["track"]}" '
+                f'keyTimes="0;{lit:.3f};0.92;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/>'
+                f"</rect>"
+            )
+        parts.append(txt(wx + ww - 14, wy + 25, "19 STEPS", size=11, fill=p["emerald"], font=MONO, weight=700, anchor="end"))
+        parts.append(txt(wx + ww - 14, wy + 43, "391 problems", size=10.5, fill=p["muted"], font=MONO, weight=500, anchor="end"))
+
     elif card_key == "malbro":
         # Vertical/horizontal comparison bars for Static / Dynamic / Fused detection
         rows = [("Static", 0.833, p["muted"], "83.3%"), ("Dynamic", 0.957, p["cyan"], "95.7%"), ("Fused", 0.98, p["indigo"], "98.0%")]
@@ -324,6 +339,17 @@ def build_projects(theme: str, p: dict) -> str:
             "tags": ["Rust", "3 MiB idle", "37.8k req/s"],
         },
         {
+            "key": "learnd",
+            "title": "LearnD",
+            "badge": "LIVE",
+            "badge_col": p["emerald"],
+            "badge_bg": p["emerald_bg"],
+            "live": True,
+            "line1": "Free interview prep for 9 tech roles. No ads, no paywall.",
+            "line2": "391-problem DSA path, 217 lessons, visualizers, AI mocks.",
+            "tags": ["Next.js", "Supabase", "22 courses"],
+        },
+        {
             "key": "findot",
             "title": "FinDot",
             "badge": "LIVE DEMO",
@@ -384,12 +410,12 @@ def build_projects(theme: str, p: dict) -> str:
         txt(24, 33, "Featured Systems", size=14.5, fill=p["ink"], weight=700),
         txt(154, 33, "·  Auto-sliding card showcase", size=12, fill=p["muted"], weight=500),
         f'<circle cx="848" cy="29" r="3.5" fill="{p["cyan"]}"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>',
-        txt(974, 33, "5 SHIPPED PROJECTS", size=11, fill=p["cyan"], font=MONO, weight=600, anchor="end"),
+        txt(974, 33, f"{len(cards)} SHIPPED PROJECTS", size=11, fill=p["cyan"], font=MONO, weight=600, anchor="end"),
     ]
 
-    # Carousel keyframe values: 5 slides, hold 3.75s, glide 1.25s over 25s
+    # Carousel keyframe values: one slide every 5s (hold 3.75s, glide 1.25s)
     n_slides = len(cards)
-    dur_s = 25
+    dur_s = 5 * n_slides
     vals = []
     kt = []
     splines = []
@@ -489,7 +515,7 @@ def build_projects(theme: str, p: dict) -> str:
 
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
-        f'role="img" aria-label="Auto-sliding showcase of shipped projects: ArimaOps, FinDot, MalBro, RoleFit, and DotKIOS Security Suite">'
+        f'role="img" aria-label="Auto-sliding showcase of shipped projects: ArimaOps, LearnD, FinDot, MalBro, RoleFit, and DotKIOS Security Suite">'
         + "".join(o)
         + "</svg>"
     )
