@@ -340,7 +340,7 @@ def build_projects(theme: str, p: dict) -> str:
         },
         {
             "key": "learnd",
-            "title": "LearnD",
+            "title": "Korkai",
             "badge": "LIVE",
             "badge_col": p["emerald"],
             "badge_bg": p["emerald_bg"],
@@ -515,7 +515,7 @@ def build_projects(theme: str, p: dict) -> str:
 
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
-        f'role="img" aria-label="Auto-sliding showcase of shipped projects: ArimaOps, LearnD, FinDot, MalBro, RoleFit, and DotKIOS Security Suite">'
+        f'role="img" aria-label="Auto-sliding showcase of shipped projects: ArimaOps, Korkai, FinDot, MalBro, RoleFit, and DotKIOS Security Suite">'
         + "".join(o)
         + "</svg>"
     )

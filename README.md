@@ -25,14 +25,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
-    <img alt="Auto-sliding project cards for ArimaOps, LearnD, FinDot, MalBro, RoleFit, and DotKIOS Security Suite." src="assets/projects-dark.svg" width="100%">
+    <img alt="Auto-sliding project cards for ArimaOps, Korkai, FinDot, MalBro, RoleFit, and DotKIOS Security Suite." src="assets/projects-dark.svg" width="100%">
   </picture>
 </p>
 
 | System | Domain | Links |
 |:--|:--|:--|
 | **ArimaOps · அரிமா** | Self-hosted AI agent teams (`Rust`) | [Site](https://arimaops.tech) · [Build Log](https://sachinselvaraju.tech/blog/building-arimaops-ai-agent-team/) · [Code](https://github.com/sachindots/arimaops) |
-| **LearnD** | Free interview prep for 9 tech roles: 391-problem DSA path, 217 lessons & AI mocks (`Next.js` · `Supabase`) | [Live Site](https://dotlearnd.github.io) · [Build Log](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) · [Code](https://github.com/DotLearnd/dotlearnd.github.io) |
+| **Korkai** (formerly LearnD) | Free interview prep for 9 tech roles: 391-problem DSA path, 217 lessons & AI mocks (`Next.js` · `Supabase`) | [Live Site](https://dotlearnd.github.io) · [Build Log](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) · [Code](https://github.com/DotLearnd/dotlearnd.github.io) |
 | **FinDot** | Live NSE quant, trade forensics & 18-chapter academy (`FastAPI` · `React`) | [Live Demo](https://sachinselvaraju.tech/FinDot/) · [Build Log](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) · [Code](https://github.com/sachindots/FinDot) |
 | **MalBro** | Hybrid PE malware detector · `98.0%` TPR @ `1%` FPR (`LightGBM`) | [Build Log](https://sachinselvaraju.tech/blog/malbro-hybrid-malware-detector/) · [Code](https://github.com/sachindots/MalwareDetectorAI) |
 | **RoleFit** | Private browser-local ATS resume & JD match studio (`TypeScript`) | [Live App](https://sachinselvaraju.tech/rolefit/) · [Code](https://github.com/sachindots/rolefit) |
@@ -62,7 +62,7 @@ Build logs and field notes from [sachinselvaraju.tech/blog](https://sachinselvar
 <!-- BLOG:START -->
 | Date | Article |
 |:--|:--|
-| `2026‑12‑13` | [Building LearnD: free interview prep for 9 tech roles](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) |
+| `2026‑12‑13` | [Building Korkai (formerly LearnD): free interview prep for 9 tech roles](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) |
 | `2026‑12‑12` | [Building FinDot: a privacy-first NSE portfolio tracker and finance course](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) |
 | `2026‑12‑11` | [Molmo 3: a free AI that guesses distance from one photo](https://sachinselvaraju.tech/blog/molmo-3-distance-from-one-photo/) |
 | `2026‑12‑10` | [3 AI and research internships closing soon (December 2026)](https://sachinselvaraju.tech/blog/ai-research-internships-december-2026/) |
