@@ -62,7 +62,7 @@ Build logs and field notes from [sachinselvaraju.tech/blog](https://sachinselvar
 <!-- BLOG:START -->
 | Date | Article |
 |:--|:--|
-| `2026‑12‑13` | [Building Korkai (formerly LearnD): free interview prep for 9 tech roles](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) |
+| `2026‑12‑13` | [Building LearnD: free interview prep for 9 tech roles](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) |
 | `2026‑12‑12` | [Building FinDot: a privacy-first NSE portfolio tracker and finance course](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) |
 | `2026‑12‑11` | [Molmo 3: a free AI that guesses distance from one photo](https://sachinselvaraju.tech/blog/molmo-3-distance-from-one-photo/) |
 | `2026‑12‑10` | [3 AI and research internships closing soon (December 2026)](https://sachinselvaraju.tech/blog/ai-research-internships-december-2026/) |
