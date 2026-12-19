@@ -334,9 +334,9 @@ def build_projects(theme: str, p: dict) -> str:
             "badge_col": p["cyan"],
             "badge_bg": p["cyan_bg"],
             "live": True,
-            "line1": "Self-hosted AI agent teams directed from your phone.",
-            "line2": "Lead plans, workers build in sandboxes, second model reviews.",
-            "tags": ["Rust", "3 MiB idle", "37.8k req/s"],
+            "line1": "Agentic Development Environment in Rust (Desk + HQ).",
+            "line2": "Goal Boards, Sprints, isolated sandboxes, MCP & Skills.",
+            "tags": ["Rust ADE", "3 MiB idle", "37.8k req/s"],
         },
         {
             "key": "learnd",
