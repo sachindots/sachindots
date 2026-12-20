@@ -33,8 +33,8 @@
 
 | System | Domain | Links |
 |:--|:--|:--|
-| **ArimaOps · அரிமா** | Local-first Agentic Development Environment: Goal Boards, Sprints, sandboxes, GFM Markdown &amp; MCP/Skills | [Site](https://arimaops.tech) · [Docs](https://arimaops.tech/docs/) · [Tour](https://arimaops.tech/assets/video/tour.mp4) · [Code](https://github.com/sachindots/arimaops) |
-| **Dot · Voice Lab** | Private experimental voice-and-avatar desktop companion tested alongside ArimaOps (code not public) | [Preview](https://sachinselvaraju.tech/#dot-lab) · [Testing Lab](https://arimaops.tech/features.html#dot-lab) |
+| **ArimaOps · அரிமா** | One workspace to run coding agents in private repo copies, plan sprints, and approve diffs | [Site](https://arimaops.tech) · [Docs](https://arimaops.tech/docs/) · [Tour](https://arimaops.tech/assets/video/tour.mp4) · [Code](https://github.com/sachindots/arimaops) |
+| **Dot · Voice Lab** | Private voice-and-hologram desktop companion tested alongside ArimaOps (code not public) | [Preview](https://sachinselvaraju.tech/#dot-lab) · [Testing Lab](https://arimaops.tech/features.html#dot-lab) |
 | **Korkai** (formerly LearnD) | Free interview prep for 9 tech roles: 391-problem DSA path, 217 lessons & AI mocks (`Next.js` · `Supabase`) | [Live Site](https://dotlearnd.github.io) · [Build Log](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) · [Code](https://github.com/DotLearnd/dotlearnd.github.io) |
 | **FinDot** | Live NSE quant, trade forensics & 18-chapter academy (`FastAPI` · `React`) | [Live Demo](https://sachinselvaraju.tech/FinDot/) · [Build Log](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) · [Code](https://github.com/sachindots/FinDot) |
 | **MalBro** | Hybrid PE malware detector · `98.0%` TPR @ `1%` FPR (`LightGBM`) | [Build Log](https://sachinselvaraju.tech/blog/malbro-hybrid-malware-detector/) · [Code](https://github.com/sachindots/MalwareDetectorAI) |
@@ -76,10 +76,11 @@ Build logs and field notes from [sachinselvaraju.tech/blog](https://sachinselvar
 
 ### Stack & Experience
 
-**Focus &amp; Tools** — `Systems Architecture` · `AI-Assisted Engineering` · `Python` · `ML Evaluation` · `Security` · `FastAPI` · `TypeScript` · `Linux` · `Docker`
+**Focus** — `Systems Design` · `AI Tooling` · `Security Research` · `Python` · `ML Evaluation` · `Linux`
 
 | Period | Role | Highlights |
 |:--|:--|:--|
+| 2026 – Present | Researcher &amp; Builder · **IP Sec Labs** | Independent lab building ArimaOps, offline security tools, and private voice-agent experiments — plus weekly breakdowns as DotKIOS. |
 | Oct 2025 – Sep 2026 | ML Data Associate II · **Amazon** | Evaluated 200+ Alexa LLM responses daily; structured failure modes for model improvement. |
 | May 2025 – Sep 2025 | Python Developer · **Utsaha Technologies** | Migrated 10+ Spring Boot microservices to FastAPI; built REST APIs and ETL pipelines for AI models. |
 | Aug 2024 – Apr 2025 | Freelance Developer · **Atmega Software** | Delivered 8+ client and startup projects across automation, web apps, and API integrations. |
