@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://sachinselvaraju.tech/#meet-sachin">
+  <a href="https://sachinselvaraju.tech">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/topology-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/topology-light.svg">
-      <img alt="Sachin Selvaraju — Monochrome avatar introducing shipped systems." src="assets/topology-dark.svg" width="100%">
+      <img alt="Sachin Selvaraju — Researcher & Builder at IP Sec Labs." src="assets/topology-dark.svg" width="100%">
     </picture>
   </a>
 </p>
