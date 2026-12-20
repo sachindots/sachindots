@@ -163,8 +163,8 @@ def build_hero(theme: str, p: dict, uri: str) -> str:
         # Speech bubble card
         f'<rect x="256" y="122" width="686" height="58" rx="10" fill="{p["card"]}" stroke="{p["border"]}"/>',
         f'<rect x="256" y="122" width="3.5" height="58" rx="1.75" fill="{p["cyan"]}"/>',
-        txt(274, 146, "\"Hi, I'm Sachin — I can see you are visiting to know more about Sachin Dot.\"", size=13.5, fill=p["ink"], weight=500),
-        txt(274, 166, "\"I design, test, and ship real software systems. Notable builds are orbiting below.\"", size=13.0, fill=p["secondary"], weight=400),
+        txt(274, 146, "\"Signal locked. Hi, I'm Sachin — you're visiting my profile.\"", size=13.5, fill=p["ink"], weight=500),
+        txt(274, 166, "\"Scroll through to explore the systems I've built — notable builds orbit below.\"", size=13.0, fill=p["secondary"], weight=400),
         # Bottom pills
         f'<rect x="256" y="194" width="308" height="26" rx="13" fill="{p["cyan_bg"]}" stroke="{p["cyan"]}" stroke-opacity="0.45"/>',
         txt(410, 211, "▶  Hear voice intro on sachinselvaraju.tech", size=11, fill=p["cyan"], font=MONO, weight=600, anchor="middle"),
