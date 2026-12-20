@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/topology-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/topology-light.svg">
-      <img alt="Sachin Selvaraju — Researcher & Builder at IP Sec Labs." src="assets/topology-dark.svg" width="100%">
+      <img alt="Sachin Selvaraju — AI Agentic Engineer (Ex-Amazon · LLM Evaluation · Python & Security)." src="assets/topology-dark.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -80,7 +80,7 @@ Build logs and field notes from [sachinselvaraju.tech/blog](https://sachinselvar
 
 | Period | Role | Highlights |
 |:--|:--|:--|
-| 2026 – Present | Researcher &amp; Builder · **IP Sec Labs** | Independent lab building ArimaOps, offline security tools, and private voice-agent experiments — plus weekly breakdowns as DotKIOS. |
+| 2026 – Present | Independent AI &amp; Security Projects · **IP Sec Labs** | Independent R&amp;D and open-source builds: ArimaOps (local-first multi-agent workspace), offline malware detection, and voice-assistant prototypes — plus build logs as DotKIOS. |
 | Oct 2025 – Sep 2026 | ML Data Associate II · **Amazon** | Evaluated 200+ Alexa LLM responses daily; structured failure modes for model improvement. |
 | May 2025 – Sep 2025 | Python Developer · **Utsaha Technologies** | Migrated 10+ Spring Boot microservices to FastAPI; built REST APIs and ETL pipelines for AI models. |
 | Aug 2024 – Apr 2025 | Freelance Developer · **Atmega Software** | Delivered 8+ client and startup projects across automation, web apps, and API integrations. |

@@ -170,16 +170,16 @@ def build_hero(theme: str, p: dict) -> str:
         f'<circle cx="62" cy="64" r="4" fill="{p["emerald"]}">'
         '<animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>'
         "</circle>",
-        txt(76, 68, "SACHIN SELVARAJU  ·  RESEARCHER & BUILDER  ·  IP SEC LABS", size=11, fill=p["cyan"], font=MONO, weight=700, ls=1.1),
+        txt(76, 68, "OPEN TO FULL-TIME ROLES  ·  AI AGENTIC ENGINEER  ·  EX-AMAZON", size=11, fill=p["cyan"], font=MONO, weight=700, ls=1.1),
         txt(56, 118, "Sachin Selvaraju", size=40, fill=p["ink"], weight=700, ls=-0.9),
-        txt(56, 150, "Building local-first AI developer tools, offline security systems, and weekly open-source build logs as DotKIOS.", size=14.5, fill=p["secondary"], weight=400),
+        txt(56, 150, "AI Agentic Engineer experienced in LLM evaluation, Python/FastAPI development, applied security, and community leadership.", size=14.2, fill=p["secondary"], weight=400),
         # Clean bottom link/location pills
         f'<rect x="56" y="170" width="186" height="28" rx="14" fill="{p["cyan_bg"]}" stroke="{p["cyan"]}" stroke-opacity="0.45"/>',
         txt(149, 188, "sachinselvaraju.tech", size=11, fill=p["cyan"], font=MONO, weight=600, anchor="middle"),
-        f'<rect x="254" y="170" width="146" height="28" rx="14" fill="{p["pill"]}" stroke="{p["border"]}"/>',
-        txt(327, 188, "ArimaOps · ADE", size=11, fill=p["ink"], font=MONO, weight=500, anchor="middle"),
-        f'<rect x="412" y="170" width="206" height="28" rx="14" fill="{p["pill"]}" stroke="{p["border"]}"/>',
-        txt(515, 188, "IP Sec Labs · Bengaluru", size=11, fill=p["secondary"], font=MONO, weight=500, anchor="middle"),
+        f'<rect x="254" y="170" width="142" height="28" rx="14" fill="{p["pill"]}" stroke="{p["border"]}"/>',
+        txt(325, 188, "Resume (PDF)", size=11, fill=p["ink"], font=MONO, weight=500, anchor="middle"),
+        f'<rect x="408" y="170" width="186" height="28" rx="14" fill="{p["pill"]}" stroke="{p["border"]}"/>',
+        txt(501, 188, "Bengaluru / Remote", size=11, fill=p["secondary"], font=MONO, weight=500, anchor="middle"),
     ]
 
     return (
