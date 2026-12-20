@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://sachinselvaraju.tech">
+  <a href="https://sachinselvaraju.tech/#meet-sachin">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/topology-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/topology-light.svg">
-      <img alt="Sachin Selvaraju — Animated systems topology linking ArimaOps, FinDot, MalBro, and RoleFit." src="assets/topology-dark.svg" width="100%">
+      <img alt="Sachin Selvaraju — Monochrome avatar introducing shipped systems." src="assets/topology-dark.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -22,16 +22,19 @@
 ### Shipped Systems
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
-    <img alt="Auto-sliding project cards for ArimaOps, Korkai, FinDot, MalBro, RoleFit, and DotKIOS Security Suite." src="assets/projects-dark.svg" width="100%">
-  </picture>
+  <a href="https://sachinselvaraju.tech/#projects">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+      <img alt="3D circular orbital showcase of shipped projects: ArimaOps, Dot Private Lab, Korkai, FinDot, MalBro, and RoleFit." src="assets/projects-dark.svg" width="100%">
+    </picture>
+  </a>
 </p>
 
 | System | Domain | Links |
 |:--|:--|:--|
-| **ArimaOps · அரிமா** | Agentic Development Environment: Goal Boards, Sprints, sandboxes, MCP & Skills (`Rust`) | [Site](https://arimaops.tech) · [Tour](https://arimaops.tech/assets/video/tour.mp4) · [Code](https://github.com/sachindots/arimaops) |
+| **ArimaOps · அரிமா** | Local-first Agentic Development Environment: Goal Boards, Sprints, sandboxes, GFM Markdown &amp; MCP/Skills | [Site](https://arimaops.tech) · [Docs](https://arimaops.tech/docs/) · [Tour](https://arimaops.tech/assets/video/tour.mp4) · [Code](https://github.com/sachindots/arimaops) |
+| **Dot · Voice Lab** | Private experimental voice-and-avatar desktop companion tested alongside ArimaOps (code not public) | [Preview](https://sachinselvaraju.tech/#dot-lab) · [Testing Lab](https://arimaops.tech/features.html#dot-lab) |
 | **Korkai** (formerly LearnD) | Free interview prep for 9 tech roles: 391-problem DSA path, 217 lessons & AI mocks (`Next.js` · `Supabase`) | [Live Site](https://dotlearnd.github.io) · [Build Log](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) · [Code](https://github.com/DotLearnd/dotlearnd.github.io) |
 | **FinDot** | Live NSE quant, trade forensics & 18-chapter academy (`FastAPI` · `React`) | [Live Demo](https://sachinselvaraju.tech/FinDot/) · [Build Log](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) · [Code](https://github.com/sachindots/FinDot) |
 | **MalBro** | Hybrid PE malware detector · `98.0%` TPR @ `1%` FPR (`LightGBM`) | [Build Log](https://sachinselvaraju.tech/blog/malbro-hybrid-malware-detector/) · [Code](https://github.com/sachindots/MalwareDetectorAI) |
@@ -73,7 +76,7 @@ Build logs and field notes from [sachinselvaraju.tech/blog](https://sachinselvar
 
 ### Stack & Experience
 
-**Core Stack** — `Python` · `Rust` · `TypeScript` · `Go` · `FastAPI` · `React` · `SQLite` · `LightGBM` · `Docker` · `Linux`
+**Focus &amp; Tools** — `Systems Architecture` · `AI-Assisted Engineering` · `Python` · `ML Evaluation` · `Security` · `FastAPI` · `TypeScript` · `Linux` · `Docker`
 
 | Period | Role | Highlights |
 |:--|:--|:--|
