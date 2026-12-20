@@ -116,9 +116,9 @@ def build_hero(theme: str, p: dict, uri: str) -> str:
         "</radialGradient>",
         f'<clipPath id="avclip-{theme}"><rect x="34" y="38" width="164" height="192" rx="16"/></clipPath>',
         f'<linearGradient id="scan-{theme}" x1="0" y1="0" x2="0" y2="1">'
-        f'<stop offset="0%" stop-color="{p["cyan"]}" stop-opacity="0"/>'
-        f'<stop offset="50%" stop-color="{p["cyan"]}" stop-opacity="0.32"/>'
-        f'<stop offset="100%" stop-color="{p["cyan"]}" stop-opacity="0"/>'
+        f'<stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>'
+        f'<stop offset="50%" stop-color="#ffffff" stop-opacity="0.18"/>'
+        f'<stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>'
         "</linearGradient>",
         "</defs>",
         # Background frame
