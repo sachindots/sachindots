@@ -87,9 +87,9 @@ ORBIT_PROJECTS = [
     },
     {
         "name": "Korkai",
-        "tag": "INTERVIEW PREP",
-        "line": "391 DSA problems & AI mocks.",
-        "meta": "Next.js · Supabase",
+        "tag": "LEARN BY BUILDING",
+        "line": "529 runnable problems & projects.",
+        "meta": "Next.js · Supabase · Pyodide",
         "accent": "emerald",
     },
     {
