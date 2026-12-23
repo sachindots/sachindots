@@ -26,7 +26,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
-      <img alt="3D circular orbital showcase of shipped projects: ArimaOps, Dot Private Lab, Korkai, FinDot, MalBro, and RoleFit." src="assets/projects-dark.svg" width="100%">
+      <img alt="3D circular orbital showcase of shipped projects: ArimaOps, Facet, Dot Private Lab, Korkai, FinDot, MalBro, and RoleFit." src="assets/projects-dark.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -34,6 +34,7 @@
 | System | Domain | Links |
 |:--|:--|:--|
 | **ArimaOps · அரிமா** | One workspace to run coding agents in private repo copies, plan sprints, and approve diffs | [Site](https://arimaops.tech) · [Docs](https://arimaops.tech/docs/) · [Tour](https://arimaops.tech/assets/video/tour.mp4) · [Code](https://github.com/sachindots/arimaops) |
+| **Facet** | Cross-platform multi-account desktop launcher isolating `HOME` / `~/.gemini` &amp; app profiles side by side (`Rust` · `Tauri v2` · `React`, private source) | [Live Site](https://facet-app-bj4.pages.dev) · [Launch Film](https://github.com/sachindots/multispace-releases/releases/download/media/facet-launch.mp4) · [Releases](https://github.com/sachindots/multispace-releases) |
 | **Korkai · கொற்கை** | A free place to learn software by building: 529 coding problems you run and test in the browser, app projects & 265 lessons (`Next.js` · `Supabase` · `Pyodide`) | [Live Site](https://dotlearnd-github-io.sachinselvarajuofficial.workers.dev) · [Build Log](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) |
 | **Dot · Voice Lab** | Private voice-and-hologram desktop companion tested alongside ArimaOps (code not public) | [Preview](https://sachinselvaraju.tech/#dot-lab) · [Testing Lab](https://arimaops.tech/features.html#dot-lab) |
 | **FinDot** | Live NSE quant, trade forensics & 18-chapter academy (`FastAPI` · `React`) | [Live Demo](https://sachinselvaraju.tech/FinDot/) · [Build Log](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) · [Code](https://github.com/sachindots/FinDot) |

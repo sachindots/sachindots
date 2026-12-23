@@ -79,6 +79,13 @@ ORBIT_PROJECTS = [
         "accent": "cyan",
     },
     {
+        "name": "Facet",
+        "tag": "DESKTOP · RUST",
+        "line": "One app, every identity side by side.",
+        "meta": "Rust · Tauri v2 · React",
+        "accent": "cyan",
+    },
+    {
         "name": "Dot · Lab",
         "tag": "PRIVATE R&D",
         "line": "Private voice & hologram lab.",
@@ -236,7 +243,7 @@ def build_projects_orbit(theme: str, p: dict) -> str:
         f'<circle cx="{cx - 50:.1f}" cy="{cy:.1f}" r="3.8" fill="{p["cyan"]}">'
         '<animate attributeName="opacity" values="1;0.3;1" dur="2.0s" repeatCount="indefinite"/>'
         "</circle>",
-        txt(cx + 8, cy + 4, "6 BUILDS · 3D", size=10.5, fill=p["ink"], font=MONO, weight=700, anchor="middle", ls=0.9),
+        txt(cx + 8, cy + 4, f"{n} BUILDS · 3D", size=10.5, fill=p["ink"], font=MONO, weight=700, anchor="middle", ls=0.9),
     ]
 
     # 6 large futuristic orbiting project panels (252x122, scaling 0.62 back -> 1.12 front!)
@@ -296,11 +303,11 @@ def build_projects_orbit(theme: str, p: dict) -> str:
         )
 
     # Bottom footer label
-    o.append(txt(cx, h - 18, "ArimaOps  ·  Dot (Private Lab)  ·  Korkai  ·  FinDot  ·  MalBro  ·  RoleFit", size=11, fill=p["muted"], font=MONO, weight=500, anchor="middle"))
+    o.append(txt(cx, h - 18, "ArimaOps  ·  Facet  ·  Dot (Private Lab)  ·  Korkai  ·  FinDot  ·  MalBro  ·  RoleFit", size=11, fill=p["muted"], font=MONO, weight=500, anchor="middle"))
 
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
-        f'role="img" aria-label="Large futuristic 3D circular rotating panel showcasing ArimaOps, Dot Private Lab, Korkai, FinDot, MalBro, and RoleFit">'
+        f'role="img" aria-label="Large futuristic 3D circular rotating panel showcasing ArimaOps, Facet, Dot Private Lab, Korkai, FinDot, MalBro, and RoleFit">'
         + "".join(o)
         + "</svg>"
     )
