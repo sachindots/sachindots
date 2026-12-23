@@ -31,11 +31,16 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://sachinselvaraju.tech/assets/video/korkai-launch.mp4"><img alt="Watch the one-minute Korkai launch film" src="assets/korkai-launch.webp" width="640"></a><br>
+  <sub><b>New: Korkai.</b> Learn software by building things, free at <a href="https://korkai.space">korkai.space</a>. Click the picture to watch the one-minute film.</sub>
+</p>
+
 | System | Domain | Links |
 |:--|:--|:--|
 | **ArimaOps · அரிமா** | One workspace to run coding agents in private repo copies, plan sprints, and approve diffs | [Site](https://arimaops.tech) · [Docs](https://arimaops.tech/docs/) · [Tour](https://arimaops.tech/assets/video/tour.mp4) · [Code](https://github.com/sachindots/arimaops) |
 | **Facet** | Cross-platform multi-account desktop launcher isolating `HOME` / `~/.gemini` &amp; app profiles side by side (`Rust` · `Tauri v2` · `React`, private source) | [Live Site](https://facet-desktop.pages.dev) · [Launch Film](https://sachinselvaraju.tech/assets/video/facet-launch.mp4) · [Releases](https://github.com/sachindots/multispace-releases) |
-| **Korkai · கொற்கை** | A free place to learn software by building: 529 coding problems you run and test in the browser, app projects & 265 lessons (`Next.js` · `Supabase` · `Pyodide`) | [Live Site](https://dotlearnd-github-io.sachinselvarajuofficial.workers.dev) · [Build Log](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) |
+| **Korkai · கொற்கை** | A free place to learn software by building things: 605 problems you run and test in the browser, 306 lessons, app projects & interview prep (`Next.js` · `Supabase` · `Pyodide`) | [Live Site](https://korkai.space) · [Launch Film](https://sachinselvaraju.tech/assets/video/korkai-launch.mp4) · [Build Log](https://sachinselvaraju.tech/blog/building-learnd-free-interview-prep/) |
 | **Dot · Voice Lab** | Private voice-and-hologram desktop companion tested alongside ArimaOps (code not public) | [Preview](https://sachinselvaraju.tech/#dot-lab) · [Testing Lab](https://arimaops.tech/features.html#dot-lab) |
 | **FinDot** | Live NSE quant, trade forensics & 18-chapter academy (`FastAPI` · `React`) | [Live Demo](https://sachinselvaraju.tech/FinDot/) · [Build Log](https://sachinselvaraju.tech/blog/building-findot-nse-portfolio-analytics/) · [Code](https://github.com/sachindots/FinDot) |
 | **MalBro** | Hybrid PE malware detector · `98.0%` TPR @ `1%` FPR (`LightGBM`) | [Build Log](https://sachinselvaraju.tech/blog/malbro-hybrid-malware-detector/) · [Code](https://github.com/sachindots/MalwareDetectorAI) |

@@ -95,7 +95,7 @@ ORBIT_PROJECTS = [
     {
         "name": "Korkai",
         "tag": "LEARN BY BUILDING",
-        "line": "529 runnable problems & projects.",
+        "line": "605 runnable problems & projects.",
         "meta": "Next.js · Supabase · Pyodide",
         "accent": "emerald",
     },
